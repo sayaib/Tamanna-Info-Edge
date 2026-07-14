@@ -68,6 +68,16 @@ function App() {
               </ProtectedRoute>
             } />
           </Routes>
+          <footer className="app-footer">
+            <span>Developed by </span>
+            <a
+              href="https://www.linkedin.com/in/sayaib/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Sayaib Sarkar
+            </a>
+          </footer>
         </Router>
       </AuthProvider>
     </ThemeProvider>
